@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ayush Mishra monogram">
+  <rect width="64" height="64" rx="16" fill="#08090b" />
+  <rect x="5" y="5" width="54" height="54" rx="13" fill="none" stroke="#8aa8ff" stroke-opacity=".35" stroke-width="2" />
+  <path d="M17 45V20h5.4l9.1 14 9.1-14H46v25h-5.3V30.2L31.5 44l-9.2-13.8V45H17Z" fill="#8aa8ff" />
+</svg>
