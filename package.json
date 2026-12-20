@@ -2,6 +2,11 @@
   "name": "ayush-mishra-portfolio",
   "description": "Premium dark developer portfolio for Ayush Mishra, built with React, Vite, Tailwind CSS, and Framer Motion.",
   "author": "Ayush Mishra",
+  "homepage": "https://github.com/ayushmishrazx541-blip/portfolio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushmishrazx541-blip/portfolio.git"
+  },
   "private": true,
   "version": "1.0.0",
   "type": "module",

@@ -4,6 +4,8 @@ A premium, responsive, single-page developer portfolio built with React, Vite, T
 
 **Live portfolio content:** Ayush Mishra — Full Stack Developer and BCA student interested in web development, modern technologies, and practical digital products.
 
+**Repository:** <https://github.com/ayushmishrazx541-blip/portfolio>
+
 ---
 
 ## Screenshots
@@ -198,24 +200,20 @@ No API keys, tokens, or environment variables are required to build or run this 
 
 ---
 
-## Git preparation
+## Repository status
 
-No repository was created and nothing was pushed automatically.
+This `portfolio/` folder is a dedicated Git repository on branch `main`.
 
-Because this project may sit inside a larger Git working directory, initialize or use a dedicated repository for this `portfolio/` folder before committing. Suggested local commit:
+- Remote: <https://github.com/ayushmishrazx541-blip/portfolio.git>
+- Initial commit message: `Initial professional portfolio`
+
+For future updates:
 
 ```bash
-git init
+git status
 git add .
-git commit -m "feat: add premium Ayush Mishra developer portfolio"
-git branch -M main
-```
-
-Then create the remote repository on GitHub if desired and push only after review:
-
-```bash
-git remote add origin git@github.com:ayushmishrazx541-blip/<repository-name>.git
-git push -u origin main
+git commit -m "describe your change"
+git push
 ```
 
 ---
